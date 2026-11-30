@@ -1,0 +1,3 @@
+Este texto serve para testar um ransonware
+O proposito é criptografar tudo o que estiver aqui.
+Se tudo ocorrer nos conformes, não será possivel ler este texto até que seja descriptografado
